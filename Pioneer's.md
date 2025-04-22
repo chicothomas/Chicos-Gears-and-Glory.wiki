@@ -1,7 +1,7 @@
 # Major Pioneers
 
 ## Elira Thorne
-**Role:** Lead engineer and creator of most early Create-based technology
+**Role:** Mechanic and creator of most early Create-based technology
 
 **Expedition:** Four
 
