@@ -93,3 +93,66 @@
 | Mechanical Drill/Saw | &6&o“The Drill put miners out of work. The Saw did the same to lumberjacks. Most took up new roles - cooks, engineers, guides. Some just wandered off. Said the machines didn’t need them anymore.” |
 | Primitive Flying Machine | “Elira joined Expedition Four to keep an eye on her father, Elias - a stubborn explorer with a knack for getting lost. Her machines helped him reach the unreachable. She just hoped they’d help bring him back too.” |
 
+### Molten Age
+&d1. Through Fire and Quartz
+&7Some say the Nether portal was uncovered by Elias while digging through ancient basalt strata. Elira confirmed its stability, but declined to follow through. She had her machines—and her temperature—just right.&r
+
+&7So the mantle passed. Roarke led the charge. Dara brought the fire. Marr, the questions. And together, they entered the molten unknown.&r
+
+&d2. Blown Away
+&7Most pioneers couldn’t last more than a few minutes in the open heat. Roarke, stubborn as ever, pushed through long enough to rig makeshift cooling fans. He called them “life support.” Others just called it a miracle.&r
+
+&d3. Spiritual Interference
+&7Dr. Marr was the first to call it “hell.” Not figuratively—she meant it. Her notes speak of spectral vibrations, inexplicable heat signatures, and obsidian that hummed at night. Dara, of course, wanted to poke it with a stick.&r
+
+&d4. Pole Position
+&7Roarke wanted to build a proper bridge. Flint didn’t wait. She overloaded piston tech to hurl herself across a lava lake, landing on a crumbling fortress. “We’re here, aren’t we?” she said, grinning through soot. Roarke nearly throttled her.&r
+
+&d5. Blaze of Glory
+&7They say Roarke walked straight into the blaze den in full copper armor. Dara laughed herself hoarse, waving her fan-prototype like a flag. Marr stood at the edge, silent. “What’s the ethical line,” she wrote, “between fuel... and life?”&r
+
+&d6. No Assembly Required
+&7Most gave up on the Mechanical Crafter after three tries. Marr didn’t. “It’s not inefficiency,” she wrote, “it’s elegance misunderstood.” Roarke hated the wiring. Dara tried to cook eggs on the top. Neither succeeded. Marr built a system that changed everything.&r
+
+&d7. Wheels of Misfortune
+&7The pioneers set it up from Marr’s blueprints—something about ore decomposition ratios. No one could explain why it worked. All anyone remembers is the incident with the shaft, the bucket of gravel, and the explosion that knocked Roarke clean off the catwalk.&r
+
+&d8. Burn Notice
+&6“Roarke: I get it running. Doesn’t have to be pretty. Just has to survive.”&r
+&6“Flint: If it doesn’t melt down once, you’re playing too safe.”&r
+&6“Marr: We can control the chaos. If we choose to.”&r
+&7Their philosophies were different, but somehow, the Foundry held.&r
+
+&d9. Hose It Down
+&7There was a ripple in the lava—something moving. Before anyone could stop her, Dara had already descended via Hose Pulley, yelling something about “lava seahorses.” Roarke was livid. Marr made a note: “Cognitive dissonance in the face of impossibility.”&r
+
+&d10. Much Assembly Required
+&7Precision Mechanisms weren’t meant to be mass-crafted. Marr knew that. “Let the mechanism be,” she scribbled, “and it becomes more than parts.” She was right. If you listen closely, you can still hear them tick.&r
+
+&d11. In Cogs We Trust
+&7After the End was breached, Expedition Seven uncovered a mineral that reshaped reality. Expedition Eight followed with ambition—and economics. They minted the Cog and rewrote the frontier. Progress surged. So did discontent.&r
+
+&d12. Spud Warfare
+&7Built from pipes and excess air pressure, the Potato Cannon became Dara’s pet project. “It’s like shooting ducks,” she declared, pelting Blaze across a lava field. Roarke called it a waste. Marr refused to comment. Her potato was still warm.&r
+
+&d13. Load-Bearing Ghast
+&7No one saw her do it. One moment, the spawner was empty. The next: a Ghast, confined, humming. “As expected,” Marr said. Her logs suggest she needed the chunk kept active… “for observational continuity.” What that means is anyone’s guess.&r
+
+&d14. Groundbreaking
+&7Roarke looked more machine than man—jetpack strapped on, drill in hand, block picker slung at his side. They say he once mined an entire chunk before breakfast. Lava? Whisked away. Hostiles? Launched into the lake. Science stops for no one.&r
+
+&d15. Video Killed the Radio Star
+&7Productivity plummeted the day someone rewired the old radio into a TV. Soon came arcade boxes, band stations, power surges. Roarke banned them. Dara hacked hers to run lava pump diagnostics. Marr just turned the volume down.&r
+
+&d16. Current Affairs
+&7Quartz changed everything. From sensors to computing, it’s the hidden spine of modern tech. Elira called it “the signal stone.” Marr theorized its lattice could be conscious. Roarke just wanted it grounded. Flint wanted to overclock it.&r
+
+17.&dCritical Mass
+&6&o"The first tank was cobbled together from copper plating. It leaked. It hissed. It held. Roarke called it “good enough.” Marr spent days recalibrating pressure valves. Dara tried to ride one down a lavafall. All three learned something. They realised the potential of releasing stored heat as a new form of energy."&r
+
+18. Pour Decisions
+&7The mold-locking method? Marr’s idea. Quiet genius. Wrote a two-page thesis on “flow stabilization under semi-repeating cast conditions.” Everyone else just called it “really handy.”&r
+
+19. Going With The Flow
+&6&o"Roarke insisted on pressure testing. Dara turned it up too far. Marr added the filter system. One of the crew got stuck during the first trial, no one said who. That’s why the windows were added. Just in case it happened again."
+
